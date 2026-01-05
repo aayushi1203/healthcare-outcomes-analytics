@@ -1,0 +1,11 @@
+# created by virtualenv automatically
+
+cat > .gitignore << 'EOF'
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+env/
+data/raw/*
+data/processed/*
+.DS_Store
+EOF
