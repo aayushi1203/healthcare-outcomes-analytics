@@ -1,0 +1,23 @@
+# Ignore unnecessary files to keep image small
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+venv/
+
+.git
+.gitignore
+
+# Ignore datasets (VERY IMPORTANT for your case)
+data/
+datasets/
+*.h5
+*.pt
+*.pth
+*.zip
+
+# OS junk
+.DS_Store
